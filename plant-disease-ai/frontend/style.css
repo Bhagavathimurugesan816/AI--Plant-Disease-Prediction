@@ -1,0 +1,83 @@
+body {
+    background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 500px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 30px rgba(0,0,0,0.6);
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+h1 i {
+    color: #00ff88;
+}
+
+/* Image */
+img {
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    margin-top: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Status */
+#status {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #aaa;
+}
+
+/* Result */
+#result {
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+.icon {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.healthy {
+    color: #00ff88;
+}
+
+.diseased {
+    color: #ff4d4d;
+}
+.warning {
+    color: #ffaa00;
+}
